@@ -1,0 +1,29 @@
+## 📄 .gitignore
+
+```gitignore
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Node modules (if ever used)
+node_modules/
+
+# Build directories (if using a build tool later)
+dist/
+build/
+
+# Log files
+*.log
+
+# Environment files (if added later)
+.env
+
+# VS Code settings
+.vscode/
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Preview images/screenshots
+preview.png
